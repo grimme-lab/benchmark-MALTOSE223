@@ -7,7 +7,7 @@ Relative conformer energy benchmark set of alpha-maltose, evaluated against DLPN
 The reference values are taken from the original publication of _Marianski, Supady, Ingram, Schneider, Baldauf_ (2017), who established DLPNO-CCSD(T)/CBS(3,4) as a benchmark-quality method for carbohydrate conformational energies.
 
 _J. Chem. Theory Comput._, **2017**, _13_, 481-487 ([DOI](https://doi.org/10.1021/acs.jctc.6b00876)).
-The geometries and reference/comparison data were taken from the Supporting Information of the original publication (see `paper.pdf` in `../glucose-maltose/`).
+The geometries and reference/comparison data were taken from the Supporting Information of the original publication.
 
 ## Dataset Information
 - **Systems**: 223 alpha-maltose conformers, giving 222 relative conformer energies with respect to the DLPNO-CCSD(T)/CBS(3,4) lowest-energy conformer, `maltose_001`.
